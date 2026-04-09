@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi I'm Mohammed Tarek 👋
+### Computer Science Student | AI & Cybersecurity Enthusiast
 
-<!--
-**mohammadtarekk810-boop/mohammadtarekk810-boop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🎓 **Academic:** 1st Year CS Student (2nd Semester) | Excellent Standing.
+- 💻 **Web Dev:** Focused on Full-Stack Development using **React.js**.
+- 🛡️ **Cybersecurity:** Aspiring **Red Team Specialist** | Building lab environments.
+- 🤖 **AI:** Passionate about learning and integrating Artificial Intelligence.
+- ⚙️ **Hardware:** Experienced with **PIC Microcontrollers** & Embedded C.
 
-Here are some ideas to get you started:
+### 🛠 Tech Stack:
+- **Languages:** JavaScript, C, Embedded C.
+- **Web:** React.js, HTML5, CSS3.
+- **Tools:** VirtualBox, Kali Linux, PICkit 3.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📈 GitHub Stats:
+![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=mohammadtarekk810-boop&show_icons=true&theme=radical)
